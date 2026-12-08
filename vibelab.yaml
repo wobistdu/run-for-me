@@ -1,6 +1,6 @@
 app:
   id: '7710228625718689843'
-  name: 自在跑
+  name: 空间越野跑
   slogan: 你负责放松，分身负责跑山｜AI 随地形生成动作的桌面越野沙盘
   description: '你歇一会儿，你的分身已经跑进山里
 
@@ -63,7 +63,7 @@ app:
   - release-assets/detail.jpg
   videos: []
 version:
-  name: 0.3.4
+  name: 0.3.5
   notes: '【自在跑 0.3.4】
 
     - 应用名更新为自在跑，保留原有角色、里程与打卡记录
